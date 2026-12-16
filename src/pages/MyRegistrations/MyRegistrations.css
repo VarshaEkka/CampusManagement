@@ -1,0 +1,98 @@
+
+.registration-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.my-registration-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.my-registration-card > img {
+  width: 135px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.my-registration-info {
+  flex: 1;
+}
+
+.registration-category {
+  color: var(--primary);
+  font-size: var(--font-xs);
+}
+
+.my-registration-info h3 {
+  font-size: var(--font-base);
+  margin: 4px 0 8px;
+}
+
+.my-registration-info p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-secondary);
+  font-size: var(--font-xs);
+  margin-top: 5px;
+}
+
+.registration-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.status-confirmed,
+.status-ended {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: var(--radius-full);
+}
+
+.status-confirmed {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.status-ended {
+  background: var(--surface-secondary);
+  color: var(--text-secondary);
+}
+
+.cancel-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--danger);
+  background: transparent;
+  font-size: var(--font-xs);
+}
+
+@media (max-width: 650px) {
+  .my-registration-card {
+    flex-wrap: wrap;
+  }
+
+  .my-registration-card > img {
+    width: 100%;
+    height: 170px;
+  }
+
+  .registration-actions {
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

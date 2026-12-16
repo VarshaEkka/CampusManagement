@@ -1,0 +1,44 @@
+
+.stats-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.stats-card p {
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+.stats-card h2 {
+  font-size: var(--font-2xl);
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.stats-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-md);
+}
+
+.stats-icon.blue {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.stats-icon.green {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.stats-icon.orange {
+  background: var(--warning-light);
+  color: var(--warning);
+}

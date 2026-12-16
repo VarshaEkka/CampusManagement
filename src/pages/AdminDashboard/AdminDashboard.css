@@ -1,0 +1,51 @@
+
+.admin-events-section {
+  margin-top: 38px;
+}
+
+.admin-table-wrapper {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 17px 20px;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--font-sm);
+}
+
+.admin-table th {
+  background: var(--surface-secondary);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.admin-table td {
+  color: var(--text-primary);
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-empty {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 25px;
+}
+
+@media (max-width: 600px) {
+  .admin-page .page-header {
+    align-items: flex-start;
+  }
+}
